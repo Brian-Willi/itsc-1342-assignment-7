@@ -1,0 +1,3 @@
+ c:\Users\brian\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher 63059 -- 'C:\Users\brian\Desktop\ITSC 1342\Assignment 7\tests\test_solution.py'  
+ALL UNIT TESTS PASSED - ASSIGNMENT 7
+PS C:\Users\brian\Desktop\ITSC 1342\Assignment 7\tests> 
